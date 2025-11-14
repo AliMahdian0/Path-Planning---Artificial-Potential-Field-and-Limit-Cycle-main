@@ -1,0 +1,146 @@
+Testing for Obstacle Center: (30.0, 30.0)
+center_offset = -30, best alpha = 0.011000, minimum distance = 116.348372, intersect1_x = 23.674310, intersect1_y = 37.745040
+
+Testing for Obstacle Center: (28.5, 31.5)
+center_offset = -30, best alpha = 0.025000, minimum distance = 114.587651, intersect1_x = 36.109958, intersect1_y = 25.012432
+
+Testing for Obstacle Center: (33.5, 28.5)
+center_offset = -30, best alpha = 0.012000, minimum distance = 113.869341, intersect1_x = 26.908252, intersect1_y = 36.019898
+
+Testing for Obstacle Center: (27.0, 33.0)
+center_offset = -30, best alpha = 0.018000, minimum distance = 113.413677, intersect1_x = 34.465029, intersect1_y = 26.346178
+
+Testing for Obstacle Center: (35.0, 27.0)
+center_offset = -30, best alpha = 0.020000, minimum distance = 112.878165, intersect1_x = 28.243719, intersect1_y = 34.372426
+
+Testing for Obstacle Center: (25.0, 34.0)
+center_offset = -30, best alpha = 0.022000, minimum distance = 112.668421, intersect1_x = 32.319351, intersect1_y = 27.186257
+
+Testing for Obstacle Center: (36.0, 25.0)
+center_offset = -30, best alpha = 0.019000, minimum distance = 112.372459, intersect1_x = 29.083436, intersect1_y = 32.222267
+
+Testing for Obstacle Center: (40.0, 40.0)
+center_offset = -20, best alpha = 0.012000, minimum distance = 114.839093, intersect1_x = 33.802834, intersect1_y = 47.848257
+
+Testing for Obstacle Center: (38.5, 41.5)
+center_offset = -20, best alpha = 0.011000, minimum distance = 114.033929, intersect1_x = 46.190610, intersect1_y = 35.108246
+
+Testing for Obstacle Center: (43.5, 38.5)
+center_offset = -20, best alpha = 0.009000, minimum distance = 113.465329, intersect1_x = 36.992138, intersect1_y = 46.092610
+
+Testing for Obstacle Center: (37.0, 43.0)
+center_offset = -20, best alpha = 0.011000, minimum distance = 113.212650, intersect1_x = 44.523304, intersect1_y = 36.412141
+
+Testing for Obstacle Center: (45.0, 37.0)
+center_offset = -20, best alpha = 0.004000, minimum distance = 112.852256, intersect1_x = 38.283915, intersect1_y = 44.409062
+
+Testing for Obstacle Center: (35.0, 44.0)
+center_offset = -20, best alpha = 0.009000, minimum distance = 112.746023, intersect1_x = 42.355600, intersect1_y = 37.225404
+
+Testing for Obstacle Center: (46.0, 35.0)
+center_offset = -20, best alpha = 0.006000, minimum distance = 112.673314, intersect1_x = 39.100984, intersect1_y = 42.239032
+
+Testing for Obstacle Center: (50.0, 50.0)
+center_offset = -10, best alpha = 0.008000, minimum distance = 114.538951, intersect1_x = 43.991704, intersect1_y = 57.993771
+
+Testing for Obstacle Center: (48.5, 51.5)
+center_offset = -10, best alpha = 0.008000, minimum distance = 113.805859, intersect1_x = 56.303904, intersect1_y = 45.247074
+
+Testing for Obstacle Center: (53.5, 48.5)
+center_offset = -10, best alpha = 0.004000, minimum distance = 113.597775, intersect1_x = 47.102573, intersect1_y = 56.185892
+
+Testing for Obstacle Center: (47.0, 53.0)
+center_offset = -10, best alpha = 0.004000, minimum distance = 113.283318, intersect1_x = 54.614312, intersect1_y = 46.517543
+
+Testing for Obstacle Center: (55.0, 47.0)
+center_offset = -10, best alpha = 0.005000, minimum distance = 112.994806, intersect1_x = 48.379873, intersect1_y = 54.494926
+
+Testing for Obstacle Center: (45.0, 54.0)
+center_offset = -10, best alpha = 0.003000, minimum distance = 112.818393, intersect1_x = 52.402813, intersect1_y = 47.277027
+
+Testing for Obstacle Center: (56.0, 45.0)
+center_offset = -10, best alpha = 0.008000, minimum distance = 112.732742, intersect1_x = 49.141498, intersect1_y = 52.277427
+
+Testing for Obstacle Center: (60.0, 60.0)
+center_offset = 0, best alpha = 0.010000, minimum distance = 114.661147, intersect1_x = 54.275758, intersect1_y = 68.199577
+
+Testing for Obstacle Center: (58.5, 61.5)
+center_offset = 0, best alpha = 0.003000, minimum distance = 113.956526, intersect1_x = 66.474040, intersect1_y = 55.465542
+
+Testing for Obstacle Center: (63.5, 58.5)
+center_offset = 0, best alpha = 0.009000, minimum distance = 113.737294, intersect1_x = 57.298638, intersect1_y = 66.344941
+
+Testing for Obstacle Center: (57.0, 63.0)
+center_offset = 0, best alpha = 0.005000, minimum distance = 113.412838, intersect1_x = 64.746892, intersect1_y = 56.676578
+
+Testing for Obstacle Center: (65.0, 57.0)
+center_offset = 0, best alpha = 0.003000, minimum distance = 112.857917, intersect1_x = 58.483843, intersect1_y = 64.585492
+
+Testing for Obstacle Center: (55.0, 64.0)
+center_offset = 0, best alpha = 0.010000, minimum distance = 113.103118, intersect1_x = 62.495460, intersect1_y = 57.380478
+
+Testing for Obstacle Center: (66.0, 55.0)
+center_offset = 0, best alpha = 0.002000, minimum distance = 112.405778, intersect1_x = 59.207020, intersect1_y = 62.338626
+
+Testing for Obstacle Center: (70.0, 70.0)
+center_offset = 10, best alpha = 0.006000, minimum distance = 114.844844, intersect1_x = 64.778179, intersect1_y = 78.528340
+
+Testing for Obstacle Center: (68.5, 71.5)
+center_offset = 10, best alpha = 0.005000, minimum distance = 114.150450, intersect1_x = 76.751056, intersect1_y = 65.850215
+
+Testing for Obstacle Center: (73.5, 68.5)
+center_offset = 10, best alpha = 0.008000, minimum distance = 113.647822, intersect1_x = 67.629074, intersect1_y = 76.595198
+
+Testing for Obstacle Center: (67.0, 73.0)
+center_offset = 10, best alpha = 0.003000, minimum distance = 113.392857, intersect1_x = 74.950529, intersect1_y = 66.934599
+
+Testing for Obstacle Center: (75.0, 67.0)
+center_offset = 10, best alpha = 0.003000, minimum distance = 112.980343, intersect1_x = 68.699994, intersect1_y = 74.765946
+
+Testing for Obstacle Center: (65.0, 74.0)
+center_offset = 10, best alpha = 0.002000, minimum distance = 113.274570, intersect1_x = 72.622893, intersect1_y = 67.527636
+
+Testing for Obstacle Center: (76.0, 65.0)
+center_offset = 10, best alpha = 0.002000, minimum distance = 112.436264, intersect1_x = 69.305191, intersect1_y = 72.428293
+
+Testing for Obstacle Center: (80.0, 80.0)
+center_offset = 20, best alpha = 0.008000, minimum distance = 115.473119, intersect1_x = 75.877561, intersect1_y = 89.110735
+
+Testing for Obstacle Center: (78.5, 81.5)
+center_offset = 20, best alpha = 0.006000, minimum distance = 114.611300, intersect1_x = 87.270452, intersect1_y = 76.695921
+
+Testing for Obstacle Center: (83.5, 78.5)
+center_offset = 20, best alpha = 0.010000, minimum distance = 114.076459, intersect1_x = 78.368829, intersect1_y = 87.083186
+
+Testing for Obstacle Center: (77.0, 83.0)
+center_offset = 20, best alpha = 0.007000, minimum distance = 113.673589, intersect1_x = 85.374755, intersect1_y = 77.535252
+
+Testing for Obstacle Center: (85.0, 77.0)
+center_offset = 20, best alpha = 0.003000, minimum distance = 113.412235, intersect1_x = 79.166245, intersect1_y = 85.122026
+
+Testing for Obstacle Center: (75.0, 84.0)
+center_offset = 20, best alpha = 0.004000, minimum distance = 113.141308, intersect1_x = 82.897389, intersect1_y = 77.865569
+
+Testing for Obstacle Center: (86.0, 75.0)
+center_offset = 20, best alpha = 0.001000, minimum distance = 112.835438, intersect1_x = 79.509904, intersect1_y = 82.607802
+
+Testing for Obstacle Center: (90.0, 90.0)
+center_offset = 30, best alpha = 0.011000, minimum distance = 117.760968, intersect1_x = 89.988975, intersect1_y = 99.999994
+
+Testing for Obstacle Center: (88.5, 91.5)
+center_offset = 30, best alpha = 0.010000, minimum distance = 116.076285, intersect1_x = 98.370235, intersect1_y = 89.894239
+
+Testing for Obstacle Center: (93.5, 88.5)
+center_offset = 30, best alpha = 0.006000, minimum distance = 115.472898, intersect1_x = 91.521154, intersect1_y = 98.302253
+
+Testing for Obstacle Center: (87.0, 93.0)
+center_offset = 30, best alpha = 0.007000, minimum distance = 114.701409, intersect1_x = 96.449756, intersect1_y = 89.728592
+
+Testing for Obstacle Center: (95.0, 87.0)
+center_offset = 30, best alpha = 0.008000, minimum distance = 114.248279, intersect1_x = 91.070393, intersect1_y = 96.195553
+
+Testing for Obstacle Center: (85.0, 94.0)
+center_offset = 30, best alpha = 0.004000, minimum distance = 113.576752, intersect1_x = 93.654074, intersect1_y = 88.989312
+
+Testing for Obstacle Center: (96.0, 85.0)
+center_offset = 30, best alpha = 0.002000, minimum distance = 113.273313, intersect1_x = 90.252805, intersect1_y = 93.183505
